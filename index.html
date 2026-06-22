@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Habibi Water Supply</title>
+
+<style>
+
+:root{
+--primary:#0077B6;
+--secondary:#00B4D8;
+--background:#ffffff;
+--text:#333333;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--background);
+color:var(--text);
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:white;
+position:sticky;
+top:0;
+box-shadow:0 2px 10px lightgray;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:var(--primary);
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:var(--text);
+font-weight:bold;
+}
+
+.book-btn{
+padding:12px 20px;
+border:none;
+background:var(--primary);
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.book-btn:hover{
+background:var(--secondary);
+}
+
+.menu{
+display:none;
+font-size:30px;
+cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+background:#E6F4FF;
+}
+
+.left{
+width:50%;
+}
+
+.left h1{
+font-size:55px;
+color:var(--primary);
+margin-bottom:20px;
+}
+
+.left p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:14px 30px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-right:10px;
+font-size:16px;
+}
+
+.book{
+background:var(--primary);
+color:white;
+}
+
+.call{
+background:var(--secondary);
+color:white;
+}
+
+.hero img{
+width:500px;
+border-radius:20px;
+}
+
+/* Sections */
+
+section{
+padding:80px;
+text-align:center;
+}
+
+h2{
+margin-bottom:40px;
+color:var(--primary);
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+padding:30px;
+width:250px;
+border-radius:15px;
+box-shadow:0 0 10px lightgray;
+}
+
+.why{
+background:#E6F4FF;
+}
+
+.contact{
+background:#E6F4FF;
+}
+
+footer{
+background:var(--primary);
+color:white;
+padding:25px;
+text-align:center;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.menu{
+display:block;
+}
+
+.nav-links{
+display:none;
+flex-direction:column;
+position:absolute;
+top:80px;
+right:0;
+background:white;
+width:100%;
+padding:20px;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.left{
+width:100%;
+}
+
+.left h1{
+font-size:35px;
+}
+
+.hero img{
+width:100%;
+margin-top:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Habibi Water Supply
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button class="book-btn" onclick="bookTanker()">
+Book Tanker
+</button>
+
+<div class="menu" onclick="menuOpen()">
+☰
+</div>
+
+</nav>
+
+
+<section class="hero" id="home">
+
+<div class="left">
+
+<h1>24/7 Clean Water Tanker Service</h1>
+
+<p>
+Fast, Reliable & Affordable Water Supply in Your Area
+</p>
+
+<button class="btn book" onclick="bookTanker()">
+Book Now
+</button>
+
+<button class="btn call">
+Call Us
+</button>
+
+</div>
+
+<img src="WhatsApp Image 2026-06-20 at 2.55.36 PM.jpeg">
+
+</section>
+
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+🏠 Residential Water Supply
+</div>
+
+<div class="card">
+🏢 Commercial Water Supply
+</div>
+
+<div class="card">
+🚚 Emergency Water Delivery
+</div>
+
+<div class="card">
+🏊 Swimming Pool Filling
+</div>
+
+</div>
+
+</section>
+
+
+<section class="why">
+
+<h2>Why Choose Us</h2>
+
+<div class="cards">
+
+<div class="card">💧 Clean Water</div>
+
+<div class="card">⚡ Fast Delivery</div>
+
+<div class="card">💰 Affordable Prices</div>
+
+<div class="card">🕐 24/7 Service</div>
+
+</div>
+
+</section>
+
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p>
+Hum shehar bhar mein saaf aur mehfooz pani tanker ke zariye supply karte hain.
+</p>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 +92 3308602264</p>
+<p>📱 WhatsApp: +92 3308602264</p>
+<p>📧 babumeghwar7@gmail.com</p>
+<p>📍 Karachi Pakistan</p>
+
+</section>
+
+<footer>
+
+Copyright © 2026 Habibi Water Supply
+
+</footer>
+
+<script>
+
+function menuOpen(){
+document.querySelector(".nav-links")
+.classList.toggle("active");
+}
+
+function bookTanker(){
+
+let name = prompt("Apna naam likhen:");
+let phone = prompt("Apna phone number likhen:");
+let address = prompt("Apna address likhen:");
+
+if(name && phone && address){
+
+let message=
+"Water Tanker Booking%0A%0A"+
+"Name: "+name+"%0A"+
+"Phone: "+phone+"%0A"+
+"Address: "+address;
+
+window.open(
+"https://wa.me/923308602264?text="+message
+);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
